@@ -107,17 +107,6 @@ The main objectives of this project are to:
                  Automated Testing
 
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical computing |
-| Matplotlib | Data visualization |
-| Scikit-learn | Machine learning |
-| Joblib | Model persistence |
-| Pytest | Automated testing |
-| NASA NeoWs API | NEO data source |
-| Git | Version control |
-| GitHub | Repository hosting |
+
 
 
